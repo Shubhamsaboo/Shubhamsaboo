@@ -1,27 +1,42 @@
 <h1> Hi, I'm Shubham 👋 </h1>
 
-I build AI agents and ship working examples that developers can use right away. 
+I build AI agents and publish the code.
 
-Most of my work is hands-on: real code, clear patterns, and tested setups for AI Agents, Multi-agent teams, RAG, tool calling, memory, and local and cloud LLM Apps. 
+Most projects start the same way: I run into an interesting problem, build the smallest useful version, test it end to end, and add it to [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps).
 
-I run the open-source [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps), the repo where I drop complete agent templates, clean starter kits, and advanced demos that help devs skip the noise and get straight to building.
+The repo now has more than 100 open-source projects and 136K+ stars. Some are small enough to understand in one file. Others are full agent teams with tools, memory, voice, browsers, RAG, and interactive UIs.
 
-**What I work on**
+**Lately, I've been working on**
 
-- AI Agents: single-agent, multi-agent, MCP-based, browser agents, voice agents, local agents
-- Ready-to-run examples: clone → install → run
-- Dev workflows: how to structure agents, handle tools, logs, eval, planning
-- RAG setups: simple chains → agentic RAG → hybrid search → local RAG
-- Chat-with-anything apps: GitHub, Gmail, PDFs, videos, research papers
-- Fine-tuning: Gemma, Llama, and other OSS models
+- Agent Skills for Claude Code, Codex, Cursor, and other coding agents
+- Always-on agents that monitor things and do useful work in the background
+- Multi-agent teams for research, finance, coding, design, and other real workflows
+- Voice agents, browser agents, MCP apps, and generative UI
+- RAG, memory, evals, tool calling, and the less exciting parts that make agents reliable
 - Full code-first crash course on Agent Development Kit and OpenAI SDK
 
-<h2> About Me </h2>
+Everything is built to be cloned, run, pulled apart, and adapted. The projects work across Gemini, Claude, GPT, DeepSeek, Llama, Qwen, and other open-source models.
+
+
+<h2> A bit About Me </h2>
 
 - **Senior AI Product Manager** at Google Cloud helping developers BUILD, SCALE & GOVERN AI Agents with ADK, Agent Builder, Agent Engine and Vertex AI platform.
 
 - Co-author of _**["GPT-3: The Ultimate Guide To Building NLP Products With OpenAI API"](https://www.amazon.com/GPT-3-Ultimate-Building-Products-OpenAI/dp/1805125222/ref=sr_1_9?keywords=gpt3&qid=1676714335&sr=8-9)**_ and _**["Neural Search - From Prototype to Production with Jina"](https://www.amazon.com/Neural-Search-Prototype-Production-learning-powered-dp-1801816824/dp/1801816824/ref=mt_other?_encoding=UTF8&me=&qid=1665648486)**_
 
-- Opensource ecosystem for high-leverage AI builders [Unwind AI](https://www.theunwindai.com/) that delivers high-signal AI news, open-source tutorials and best agentic tools.
+My wife Gargi and I run [Unwind AI](https://www.theunwindai.com/), where we share the AI tools, tutorials, and news we find genuinely useful.
 
-**🌱 Building what's next in AI Agents, RAG, or LLMs? I'd love to chat and share input. Angel investing in the early-stage AI Agent startups (typical cheque size: $25-50k)**
+I also invest in early-stage AI agent startups, usually with checks between **$25K and $50K**.
+
+If you're building something interesting with agents, feel free to reach out.
+
+Or just pick a project from the repo and start breaking it. That's usually more fun.
+
+
+
+
+
+
+
+
+
