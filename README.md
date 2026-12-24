@@ -4,7 +4,7 @@ I build AI agents and publish the code.
 
 Most projects start the same way: I run into an interesting problem, build the smallest useful version, test it end to end, and add it to [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps).
 
-The repo now has more than 100 open-source projects and 136K+ stars. Some are small enough to understand in one file. Others are full agent teams with tools, memory, voice, browsers, RAG, and interactive UIs.
+The repo now has more than 100 open-source projects and 150k+ stars. Some are small enough to understand in one file. Others are full agent teams with tools, memory, voice, browsers, RAG, and interactive UIs.
 
 **Lately, I've been working on**
 
